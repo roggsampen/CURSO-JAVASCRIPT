@@ -1,0 +1,20 @@
+//OPERADORES LOGICOS
+
+let a = true;
+let b = false;
+
+console.log(a);
+console.log(b);
+
+console.log(`${a} && ${b} -> ${a && b}`);
+
+console.log(`${a} || ${b} -> ${a || b}`);
+
+//EJERCICIO
+//valor dentro del rango
+
+let minino = 0, maximo = 5;
+let dato = 3;
+
+let dentroRango = dato >= minino && dato <= 5;
+console.log('Valor dentro del Rango: ', dentroRango);
